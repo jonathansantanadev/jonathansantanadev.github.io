@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jonathan Felipe Santana | Python automations, AI agents and web apps</title>
+<meta name="description" content="Portfolio of Jonathan Felipe Santana: Python automations, AI agent workflows, and web apps.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:url" content="https://jonathansantanadev.github.io/">
+<meta property="og:title" content="Jonathan Felipe Santana">
+<meta property="og:description" content="Building Python automations, AI agent workflows, and web apps.">
+<meta property="og:image" content="https://jonathansantanadev.github.io/imagens/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jonathan Santana, next to screens of LevelUp Fís">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#232b47">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap">
+<link rel="icon" href="data:,">
+<!-- Ao publicar mudanças em style.css, conteudo.js ou script.js, aumente o número em ?v= nos três: evita misturar arquivos antigos do cache. -->
+<link rel="stylesheet" href="style.css?v=3">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="pular" href="#projetos" data-t="pular">Skip to projects</a>
+
+<header class="topo">
+  <button id="abrir" class="icone" aria-label="Open menu" data-rotulo="abrirMenu" aria-expanded="false" aria-controls="menu">
+    <svg viewBox="0 0 24 24"><path d="M4 6h10M4 12h16M4 18h7"/></svg>
+  </button>
+  <a class="marca" href="#inicio">Jonathan Santana</a>
+  <nav class="links" aria-label="Sections" data-rotulo="secoes">
+    <a href="#projetos" data-t="projetos">Projects</a>
+    <a href="#trajetoria" data-t="trajetoria">Background</a>
+    <a href="#sobre" data-t="sobre">About</a>
+  </nav>
+  <div class="idioma" role="group" aria-label="Language" data-rotulo="idioma">
+    <button data-idioma="en" lang="en" aria-label="EN, English" aria-pressed="true">EN</button>
+    <button data-idioma="pt" lang="pt-BR" aria-label="PT, Português" aria-pressed="false">PT</button>
+  </div>
+  <a class="icone contatar" href="#contato" aria-label="Contact" data-rotulo="contato">
+    <span data-t="contato">Contact</span>
+    <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 1-4.5 16.8L3 21l1.2-4.5A9 9 0 0 1 12 3Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg>
+  </a>
+</header>
+
+<nav id="menu" class="menu" aria-label="Main menu" data-rotulo="menu" inert>
+  <div class="vidro"></div>
+  <svg class="borda" aria-hidden="true">
+    <defs><linearGradient id="g-borda" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7cc4ff"/><stop offset=".55" stop-color="#6b74ff"/><stop offset="1" stop-color="#6b74ff" stop-opacity="0"/></linearGradient></defs>
+    <path fill="none" stroke="url(#g-borda)" stroke-width="3"/>
+  </svg>
+  <div class="itens">
+    <button id="fechar" class="icone" aria-label="Close menu" data-rotulo="fecharMenu"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6m0-6-6 6"/></svg></button>
+    <a href="#inicio" data-t="inicio">Home</a>
+    <a href="#projetos" data-t="projetos">Projects</a>
+    <a href="#trajetoria" data-t="trajetoria">Background</a>
+    <a href="#sobre" data-t="sobre">About</a>
+    <a href="#contato" data-t="contato">Contact</a>
+  </div>
+</nav>
+
+<main>
+  <section id="inicio" class="faixa heroi">
+    <div class="texto">
+      <h1 class="rv">Jonathan Felipe Santana</h1>
+      <p class="rv" style="--d:.12s" data-t="apresentacao">Building Python automations, AI agent workflows, and web apps.</p>
+      <p class="acoes rv" style="--d:.24s"><a class="botao" href="#projetos" data-t="verProjetos">View Projects</a><a class="botao leve" href="#contato" data-t="contatoLinkedin">Contact / LinkedIn</a></p>
+    </div>
+    <div class="blocos" id="blocos"></div>
+    <svg class="mar" viewBox="0 0 2880 300" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 150C240 40 480 40 720 150S1200 260 1440 150 1920 40 2160 150 2640 260 2880 150V300H0Z"/>
+      <path d="M0 200C240 280 480 280 720 200S1200 120 1440 200 1920 280 2160 200 2640 120 2880 200V300H0Z"/>
+    </svg>
+  </section>
+
+  <section id="projetos" class="faixa">
+    <h2 class="rv" data-t="projetosTitulo">Featured projects</h2>
+    <div class="grade" id="grade"></div>
+  </section>
+
+  <section id="agente" class="faixa agente">
+    <h2 class="rv" data-t="agTitulo">AI Assistant for Repetitive Tasks</h2>
+    <p class="ag-sub rv" data-t="agSubtitulo">An agent that checks information, organizes priorities, and turns every mistake into prevention.</p>
+    <ul class="tags rv"><li>Claude Code</li><li>Python</li><li>Google Sheets</li><li>Apps Script</li><li data-t="agApi">REST APIs</li></ul>
+
+    <div class="rv"><h3 data-t="agProblema">The problem</h3><p data-t="agProblemaTexto">Repetitive routines involve lots of small details: records, dates, links, and codes. A single wrong detail can cause rework or compromise the result.</p></div>
+
+    <div class="rv"><h3 data-t="agComo">How it works</h3>
+    <ol class="ag-fluxo">
+      <li><b data-t="agEtapa1">Sources</b><span data-t="agEtapa1Texto">spreadsheets, checklists, and other systems</span></li>
+      <li><b data-t="agEtapa2">AI agent</b><span data-t="agEtapa2Texto">reads the data and follows documented processes</span></li>
+      <li><b data-t="agEtapa3">Checking</b><span data-t="agEtapa3Texto">compares each item with the official source</span></li>
+      <li><b data-t="agEtapa4">Human approval</b><span data-t="agEtapa4Texto">critical actions only happen with confirmation</span></li>
+    </ol></div>
+
+    <div class="rv"><h3 data-t="agFaz">What it does</h3>
+    <ul class="ag-cards">
+      <li><h4 data-t="agCard1">Data validation</h4><p data-t="agCard1Texto">Checks dates, links, and codes before they are used and points out exactly what to fix.</p></li>
+      <li><h4 data-t="agCard2">Daily planning</h4><p data-t="agCard2Texto">Reads spreadsheets and checklists and organizes the day's priorities.</p></li>
+      <li><h4 data-t="agCard3">Learning from mistakes</h4><p data-t="agCard3Texto">Records the cause of each mistake and creates a rule so it doesn't happen again.</p></li>
+    </ul></div>
+
+    <div class="ag-dupla">
+    <div class="rv"><h3 data-t="agDemo">See it in action</h3>
+    <div class="ag-demo" id="demo">
+      <ul>
+        <li class="ok"><b data-t="agEmail1">Record 1: Supplier meeting</b><span class="ag-dados"><span data-t="agData1">"Wednesday, March 10"</span><code>priority=high</code></span><p class="ag-resultado" hidden><b data-t="agAprovado">Approved ✅</b></p></li>
+        <li class="pendente"><b data-t="agEmail2">Record 2: Report delivery</b><span class="ag-dados"><span data-t="agData2">"Thursday, March 10"</span><code>priority=high</code></span><p class="ag-resultado" hidden><b data-t="agPendencia">Issue ⛔</b> <span data-t="agErro2">The weekday doesn't match the date. Change "Thursday" to "Wednesday".</span></p></li>
+        <li class="pendente"><b data-t="agEmail3">Record 3: Equipment maintenance</b><span class="ag-dados"><span data-t="agData3">"Friday, March 12"</span><code>priority=hihg</code></span><p class="ag-resultado" hidden><b data-t="agPendencia">Issue ⛔</b> <span data-t="agErro3">Typo in the priority. Change "hihg" to "high".</span></p></li>
+      </ul>
+      <p class="ag-estado" role="status"></p>
+      <p class="acoes"><button class="botao" id="validar" data-t="agValidar">Validate records</button><button class="botao leve" id="recomecar" hidden data-t="agRecomecar">Start over</button></p>
+      <small data-t="agLegenda">Simulation with fictional data.</small>
+    </div></div>
+
+    <div class="rv"><h3 data-t="agPapel">My role in the project</h3>
+    <ul class="ag-papel">
+      <li data-t="agPapel1">Mapped and documented the processes</li>
+      <li data-t="agPapel2">Defined the validation and safety rules</li>
+      <li data-t="agPapel3">Led the creation of the scripts and integrations with AI support</li>
+      <li data-t="agPapel4">I review and approve critical actions</li>
+    </ul></div>
+    </div>
+
+    <div class="ag-fim rv"><p data-t="agFim">AI does the repetitive checking. The final decision is still human.</p><a class="botao" href="#contato" data-t="agFale">Get in touch</a></div>
+  </section>
+
+  <section id="trajetoria" class="faixa trajetoria">
+    <h2 class="rv" data-t="trajetoria">Background</h2>
+    <div class="marco rv" aria-live="polite"><small></small><h3></h3><p></p></div>
+    <div class="curva">
+      <svg aria-hidden="true">
+        <defs>
+          <linearGradient id="g-linha"><stop stop-color="#6b74ff"/><stop offset="1" stop-color="#74d0ff"/></linearGradient>
+          <linearGradient id="g-area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6b8cff" stop-opacity=".28"/><stop offset="1" stop-color="#6b8cff" stop-opacity="0"/></linearGradient>
+          <radialGradient id="g-halo"><stop stop-color="#74d0ff" stop-opacity=".7"/><stop offset="1" stop-color="#74d0ff" stop-opacity="0"/></radialGradient>
+        </defs>
+        <path class="area" fill="url(#g-area)"/>
+        <path class="linha" fill="none" stroke="url(#g-linha)" stroke-width="3" pathLength="1"/>
+        <g class="ponto"><circle r="34" fill="url(#g-halo)"/><circle r="7" fill="#74d0ff" stroke="#fff" stroke-width="2"/></g>
+      </svg>
+      <div class="anos" role="group" aria-label="Choose a year" data-rotulo="escolhaAno"></div>
+    </div>
+  </section>
+
+  <section id="sobre" class="faixa sobre">
+    <div class="rv">
+      <svg class="orbe" viewBox="0 0 200 200" aria-hidden="true">
+        <defs>
+          <radialGradient id="o1" cx=".35" cy=".25" r=".9"><stop stop-color="#ffb3ec"/><stop offset=".5" stop-color="#c45cf0"/><stop offset="1" stop-color="#5136c9"/></radialGradient>
+          <linearGradient id="o2"><stop stop-color="#ff9fdc"/><stop offset="1" stop-color="#8a4bf0"/></linearGradient>
+          <clipPath id="oc"><circle cx="100" cy="100" r="100"/></clipPath>
+        </defs>
+        <g clip-path="url(#oc)"><rect width="200" height="200" fill="url(#o1)"/>
+          <g fill="url(#o2)" stroke="#6a2fd0" stroke-opacity=".35" stroke-width="2">
+            <path d="M-10 78C40 20 90 90 210 22V62C110 118 60 62-10 112Z"/>
+            <path d="M-10 124C50 72 100 138 210 76V108C120 160 60 112-10 152Z"/>
+            <path d="M-10 166C60 122 110 182 210 126V156C130 204 60 158-10 192Z"/>
+          </g>
+          <ellipse cx="66" cy="42" rx="34" ry="16" fill="#fff" opacity=".35" transform="rotate(-28 66 42)"/></g>
+      </svg>
+      <h2 data-t="sobreTitulo">About me</h2>
+      <p data-t="sobreTexto">I started in IT, earned a degree in Physics, and worked as a teacher before moving into automation. Physics taught me to understand a problem before proposing a solution. The classroom taught me to explain things without overcomplicating them. Today I use both to build educational platforms, management systems, and AI agent workflows.</p>
+    </div>
+    <div class="rv" style="--d:.12s"><h3 data-t="ferramentas">Tools</h3><ul id="lista"></ul></div>
+  </section>
+
+  <section id="contato" class="faixa contato">
+    <h2 class="rv" data-t="contatoTitulo">Let's talk</h2>
+    <p class="rv" style="--d:.1s" data-t="contatoTexto">Reach me on LinkedIn or WhatsApp.</p>
+    <p class="canais rv" style="--d:.2s"><a class="botao" data-link="linkedin" target="_blank" rel="noopener" data-t="linkedin">Message me on LinkedIn</a><a class="botao" data-link="whatsapp" target="_blank" rel="noopener" data-t="whatsapp">Chat on WhatsApp</a></p>
+    <p class="email rv" style="--d:.3s"><span data-t="porEmail">Or by email:</span><a data-email></a><button id="copiar" data-t="copiar">Copy email</button></p>
+    <footer><span>Jonathan Felipe Santana</span><span class="redes"><a data-link="linkedin" target="_blank" rel="noopener">LinkedIn</a><a data-link="github" target="_blank" rel="noopener">GitHub</a></span><a href="#inicio" data-t="topo">Back to top</a></footer>
+  </section>
+</main>
+
+<script src="conteudo.js?v=3"></script>
+<script src="script.js?v=3"></script>
+</body>
+</html>
