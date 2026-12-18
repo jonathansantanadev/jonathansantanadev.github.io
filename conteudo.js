@@ -5,7 +5,7 @@
 // imagem: foto do projeto, no lugar da arte    nota: observação curta no cartão (opcional)
 const CONTEUDO = {
   nome: "Jonathan Santana",
-  email: "professor.jfsantana@gmail.com",
+  email: "jonathan.fsanttana@gmail.com",
   // Só números, com 55 e DDD.
   whatsapp: "5519996055767",
   linkedin: "https://www.linkedin.com/in/jonathan-santtana/",
